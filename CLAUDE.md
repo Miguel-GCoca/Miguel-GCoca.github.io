@@ -134,7 +134,7 @@ generic "AI slop" SaaS look, and other frontend taste conventions.
   publishes it.
 - `assets/files/resume.pdf` / `resume.docx` — Miguel's resume, linked from
   `_pages/resume.md`. Replaced 2026-11-22 with his newest resume from
-  `~/job_search/mechanical/` (his pick of category):
+  `~/local_projects/job_search/mechanical/` (his pick of category):
   `jpl_mechatronics_engineer/Miguel_GCoca_Resume_11-13-26.{pdf,docx}`,
   copied unchanged under the same filenames so no links change. To update
   it again, copy the newer file over these two; check first that it
@@ -370,7 +370,7 @@ ROS2, reinforcement learning and physical AI (his direction, 2026-08-27).
 **Site-wide humanizer pass (2026-11-22, commit `2318719`, Miguel reviewed
 the diffs himself):** every project page, About, the sidebar blurb and
 the tile excerpts were rewritten with his humanizer skill
-(`~/job_search/.claude/skills/humanizer/SKILL.md`), so its house rules now
+(`~/local_projects/job_search/.claude/skills/humanizer/SKILL.md`), so its house rules now
 apply to new copy anywhere on the site, not just the capstone page: no
 em/en dashes, no unneeded hyphens, no colon before a list, at most 2
 clause commas per sentence, sentence case headings. Conventions that pass
@@ -396,11 +396,11 @@ set, keep them consistent on new pages:
   magnitude faster than real worms.
 
 **C++ robotics capstone page (`_projects/cpp-robotics-capstone.md`, added
-2026-11-05 from a brief written in `~/learn_cpp/capstone-website-brief/`,
+2026-11-05 from a brief written in `~/git_repos/learn_cpp/capstone-website-brief/`,
 then revised from that folder's `IMPROVEMENTS.md` the same day):**
 finished with 3 utilities (IK, PID simulator, Kalman filter): Miguel cut
 the planned 4th, a go to goal controller, on 2026-11-22 (scope change in
-`~/learn_cpp/capstone-website-brief/website-update.md`, which overrides
+`~/git_repos/learn_cpp/capstone-website-brief/website-update.md`, which overrides
 BRIEF.md/KALMAN.md on the utility count). Don't re-add it or a "Next
 utility" roadmap entry. Tile reads `completed: "November 2026"` and the
 slug is in `_data/finished_projects.yml` (no construction banner). The IK
@@ -431,7 +431,7 @@ decisions, don't undo:
   "would blow up".
 - The ASCII plots have **26 rows**, not 25.
 - **Voice:** the prose was rewritten on 2026-11-05 at Miguel's request with
-  his humanizer skill (`~/job_search/.claude/skills/humanizer/SKILL.md`;
+  his humanizer skill (`~/local_projects/job_search/.claude/skills/humanizer/SKILL.md`;
   it lives in that repo, so it isn't auto-loaded here; read it directly).
   Its house rules apply to any new copy on this page: no em/en dashes, drop
   hyphens that aren't needed ("closed loop", "full resolution"; kept:
@@ -441,7 +441,7 @@ decisions, don't undo:
   rephrased the IMPROVEMENTS.md replacement sentences too; facts and
   numbers are unchanged, so don't restore the file's exact wording.
 - **Utility 3 (Kalman filter), added 2026-11-06 from
-  `~/learn_cpp/capstone-website-brief/KALMAN.md`**, which overrides
+  `~/git_repos/learn_cpp/capstone-website-brief/KALMAN.md`**, which overrides
   BRIEF.md where they conflict. Call it a Kalman filter tracking angle and
   speed (2 states), never "1D". It's a simulation, the program prints text
   only, and the 3 graphs (`kalman_*.png`, `.plot-figure`) were made from its
