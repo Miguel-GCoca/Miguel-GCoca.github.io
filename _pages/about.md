@@ -31,6 +31,12 @@ I'm now looking for my first full time role as a mechatronics, mechanical or sim
 - **Faculty's Choice Award**, UCF Senior Design Showcase, for [Bring ROAR to Life](/projects/bring-roar-to-life/). July 2026
 - **T-LEARN Undergraduate Research Fellowship**, University of Central Florida, $2,000. August 2022
 
+## Certifications
+
+- **Intermediate C++ Programming Techniques**, Microsoft on Coursera. December 2026. [Verify](https://coursera.org/verify/0TIMHTBTKB44)
+- **C++ Programming Fundamentals**, Microsoft on Coursera, with a [robotics capstone](/projects/cpp-robotics-capstone/). November 2026. [Verify](https://coursera.org/verify/5X2XYNCHWN3N)
+- **ROS 2 Foundations: Architecture, Programming & Core Concepts**, Packt on Coursera. September 2026. [Verify](https://coursera.org/verify/CVVOJGBBNDYZ)
+
 ## Publications
 
 Choudhury, R., Park, J.-H., Banarjee, C., Grisales Coca, M., Fukuda, D. H., Xie, R., Stout, J. R., & Thiamwong, L. (2024). Associations between monitor-independent movement summary (MIMS) and fall risk appraisal combining fear of falling and physiological fall risk in community-dwelling older adults. *Frontiers in Aging*, 5. [doi.org/10.3389/fragi.2024.1284694](https://doi.org/10.3389/fragi.2024.1284694). The paper builds on the validation work from my [Multimodal Human and Ambient Sensing System](/projects/multimodal-sensing-system/) project.

@@ -25,12 +25,18 @@ layout: default
         <script src="{{ "/assets/js/page-toc.js" | prepend: site.baseurl }}" defer></script>
       {% endif %}
     </div>
-    <nav class="site-nav">
+    <nav class="site-nav" aria-label="Site pages">
+      {% comment %}
+        Same look as the "On this page" list (custom.css). The current page
+        is marked like the TOC marks the section being read; project pages
+        count as Projects.
+      {% endcomment %}
+      <h3 class="site-nav__title">Site pages</h3>
       <ul>
-        <li><a href="{{ site.baseurl }}/about/">About</a></li>
-        <li><a href="{{ site.baseurl }}/">Projects</a></li>
-        <li><a href="{{ site.baseurl }}/resume/">Resume</a></li>
-        <li><a href="{{ site.baseurl }}/posters/">Posters</a></li>
+        <li><a href="{{ site.baseurl }}/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a></li>
+        <li><a href="{{ site.baseurl }}/"{% if page.url == "/" %} aria-current="page"{% elsif page.collection == "projects" %} aria-current="true"{% endif %}>Projects</a></li>
+        <li><a href="{{ site.baseurl }}/resume/"{% if page.url == "/resume/" %} aria-current="page"{% endif %}>Resume</a></li>
+        <li><a href="{{ site.baseurl }}/posters/"{% if page.url == "/posters/" %} aria-current="page"{% endif %}>Posters</a></li>
       </ul>
     </nav>
   </header> <!-- End Header -->

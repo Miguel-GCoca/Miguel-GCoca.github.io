@@ -1,16 +1,5 @@
 /* Custom overrides on top of the theme's main.css */
 
-.site-nav ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  text-align: center;
-}
-
-.site-nav a {
-  font-size: 22px;
-}
-
 /* Theme centers the whole .about block (avatar, name, bio paragraph) via
    .about { text-align: center }, including in its own mobile media query.
    Override just the bio text to justify while leaving the avatar/name
@@ -35,7 +24,17 @@
   margin: 0 0 10px;
 }
 
-.page-toc__title {
+/* Site links (About/Projects/Resume/Posters) under a "Site pages" heading,
+   on every page, styled exactly like the "On this page" list below: same
+   heading, same track, same 15px navy links, and the current page marked
+   the way the TOC marks the section being read. */
+.site-nav {
+  text-align: left;
+  margin-bottom: 20px; /* room above the "Contact me" heading */
+}
+
+.page-toc__title,
+.site-nav__title {
   position: relative;
   color: #333030;
   font-weight: 400;
@@ -46,7 +45,9 @@
 }
 
 .page-toc__title::before,
-.page-toc__title::after {
+.page-toc__title::after,
+.site-nav__title::before,
+.site-nav__title::after {
   content: "";
   position: absolute;
   top: 50%;
@@ -56,17 +57,25 @@
   background-color: #515151;
 }
 
-.page-toc__title::before { left: 0; }
-.page-toc__title::after { right: 0; }
+.page-toc__title::before,
+.site-nav__title::before { left: 0; }
+.page-toc__title::after,
+.site-nav__title::after { right: 0; }
 
-.page-toc__list {
+.site-nav__title {
+  margin-top: 20px;
+}
+
+.page-toc__list,
+.site-nav ul {
   list-style: none;
   margin: 0;
   padding: 0;
   border-left: 2px solid #e3e6eb;
 }
 
-.page-toc__list a {
+.page-toc__list a,
+.site-nav a {
   display: block;
   margin-left: -2px;
   padding: 5px 6px 5px 12px;
@@ -84,12 +93,15 @@
 }
 
 .page-toc__list a:hover,
-.page-toc__list a:focus-visible {
+.page-toc__list a:focus-visible,
+.site-nav a:hover,
+.site-nav a:focus-visible {
   background-color: #eef1f6;
   text-decoration-color: #263959;
 }
 
-.page-toc__list a[aria-current] {
+.page-toc__list a[aria-current],
+.site-nav a[aria-current] {
   border-left-color: #263959;
   font-weight: 700;
 }
@@ -153,6 +165,12 @@
 @media only screen and (max-width: 768px) {
   .last-updated {
     display: none;
+  }
+
+  /* ...but keep the "Contact me" heading on phones, so every page and
+     screen size shows the same three sidebar headings. */
+  .contact .contact-title {
+    display: block;
   }
 }
 
@@ -1019,6 +1037,38 @@
   .course-cert {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+/* Two .course-cert blocks side by side (the C++ page's Fundamentals and
+   Intermediate certificates). Inside the pair each block puts its
+   thumbnail above its text, since half the column is too narrow for the
+   side by side version. One column below 560px container width. Usage:
+   <div class="course-cert-pair"> <div class="course-cert">...</div> x2 </div> */
+.course-cert-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5em 2.5em;
+  max-width: 900px;
+  margin: 0 0 1.5em;
+}
+
+.course-cert-pair .course-cert {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75em;
+  margin: 0;
+}
+
+.course-cert-pair .course-cert a:has(> img) {
+  flex: none;
+  width: 260px;
+  max-width: 100%;
+}
+
+@container (max-width: 560px) {
+  .course-cert-pair {
+    grid-template-columns: 1fr;
   }
 }
 

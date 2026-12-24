@@ -40,7 +40,13 @@ generic "AI slop" SaaS look, and other frontend taste conventions.
     bio; `assets/js/page-toc.js` fills it from the page's `.section-header`
     boxes and `##` headings (first box becomes "Overview", other boxes use
     their bold text) and hides the bio, highlighting the section being
-    read. Pages with fewer than 2 entries keep the bio. New sections show
+    read. Pages with fewer than 2 entries keep the bio.
+    The sidebar has three headings on every page and screen size, all in
+    the same style: "On this page" (when there's a TOC), "Site pages" over
+    About/Projects/Resume/Posters, and "Contact me" (the theme hides that
+    one at ≤768px; custom.css shows it again). The site links share the TOC
+    list's styling (15px navy, grey track) and mark the current page with
+    `aria-current`; project pages mark Projects (Miguel's call, 2026-12-24). New sections show
     up in the TOC automatically. Other pages opt in with `toc: true` in
     front matter (About, Posters); `toc-overview: false` (Posters) keeps
     the first box's own title instead of "Overview", and
@@ -133,9 +139,10 @@ generic "AI slop" SaaS look, and other frontend taste conventions.
   text (needs numpy + Pillow). Underscore folder, so Jekyll never
   publishes it.
 - `assets/files/resume.pdf` / `resume.docx` — Miguel's resume, linked from
-  `_pages/resume.md`. Replaced 2026-11-22 with his newest resume from
-  `~/local_projects/job_search/mechanical/` (his pick of category):
-  `jpl_mechatronics_engineer/Miguel_GCoca_Resume_11-13-26.{pdf,docx}`,
+  `_pages/resume.md`. Replaced 2026-12-24 with his newest robotics resume
+  (his pick):
+  `~/local_projects/job_search/robotics/yadonai_mechatronics_research_engineer/Miguel_GCoca_Resume_12-23-26.{pdf,docx}`
+  (before that, 2026-11-22, `mechanical/jpl_mechatronics_engineer/...11-13-26`),
   copied unchanged under the same filenames so no links change. To update
   it again, copy the newer file over these two; check first that it
   doesn't name the target employer (that one didn't).
@@ -237,7 +244,8 @@ generic "AI slop" SaaS look, and other frontend taste conventions.
     unreadable at phone width otherwise), `.term-block` (program output as text
     in terminal colors), `.eq-steps`/`.eq` (numbered steps with display
     equations; no MathJax on the site, equations are HTML + Unicode),
-    `.course-cert` (small linked certificate thumbnail + text), `.plot-figure`
+    `.course-cert` (small linked certificate thumbnail + text; wrap two in
+    `.course-cert-pair` for side by side, text under each thumbnail), `.plot-figure`
     (wide light-background graph with caption, zoom link), and
     `.data-table` (opt-in clean table style replacing the theme's
     blue-gradient tables; wrap a Markdown table in
@@ -453,7 +461,11 @@ decisions, don't undo:
   info-box overlay since encoder, R and Q are already printed in the shot.
 - The Coursera certificate (`certificate.jpg`, rendered from Miguel's PDF,
   completed 2026-11-03) sits at the top in a `.course-cert` block linking to
-  the Coursera verify URL.
+  the Coursera verify URL. Under it, a second block for *Intermediate C++
+  Programming Techniques* (`certificate_intermediate.jpg`, completed
+  2026-12-21, added 2026-12-24); it's also in About's Certifications
+  section, which lists all 3 of his Coursera certificates (also ROS 2
+  Foundations, Packt, 2026-09-24). PDFs in `~/Downloads/Certifications/`.
 - Screenshot `7_robot_joint_pd.png` is cropped from the brief's copy (its
   terminal tab bar, rows 53-93, removed; 789 x 1013 px) and uses
   `.term-figure--narrow` so its text renders at the same size as the
