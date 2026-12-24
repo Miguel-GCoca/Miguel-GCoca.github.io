@@ -459,6 +459,21 @@ decisions, don't undo:
   `.term-figure--narrow` so its text renders at the same size as the
   929 px shots.
 
+**Cart pole and Unitree Go2 pages (`_projects/cart-pole-control.md`,
+`_projects/unitree-go2-walking.md`, published 2026-12-24):** built from
+briefs the training session wrote in `_briefs/<slug>/BRIEF.md` (not gitignored,
+but never commit `_briefs/`: the repo is public and the briefs
+hold private notes). Both are "In progress" with the construction banner,
+`order` 1.2 and 1.3 (after ROAR, before the capstone). Miguel keeps the
+rest of that Isaac Lab research private: no combined "Isaac Lab training"
+page and no LLM written reward section on the site. Numbers come from the
+briefs; don't round them. Each brief lists what the page must not claim
+(no hardware results, the Go2 task and reward are Unitree's, no MuJoCo
+walking yet) and open questions for Miguel (why he started, Claude Code
+mention, whether a real Go2 is planned). Later news arrives as
+`_briefs/<slug>/UPDATE-YYYY-MM-DD.md`, which overrides the brief: add a
+progress log row and fix any number or status it changes.
+
 **Needs Miguel's input/material before continuing:**
 - **High priority (2026-09-02):** `anky-jr` (ankybot) project page needs a
   new section on failure mode evaluation and analysis. Miguel called this
